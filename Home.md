@@ -1,0 +1,6 @@
+# Project Architecture
+
+# Developing features
+This is a must-read for all members contributing to this project. It allows us to have a set of conventions so that the development of the project is properly organized, documented and coordinated.
+
+[How to use the git flow branching model](https://nvie.com/posts/a-successful-git-branching-model)
