@@ -6,6 +6,11 @@ Clone the repo to your local machine
 git clone https://github.com/LupodeLupis/BrightIdeas.git
 ```
 
+Install dependencies
+```
+npm install
+```
+
 # Developing Features
 This is a must-read for all members contributing to this project. It allows us to have a set of conventions so that the development of the project is properly organized, documented and coordinated.
 
