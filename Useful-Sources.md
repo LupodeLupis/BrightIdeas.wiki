@@ -1,0 +1,1 @@
+[Class Vs Interface in TS](https://medium.com/front-end-weekly/typescript-class-vs-interface-99c0ae1c2136)
