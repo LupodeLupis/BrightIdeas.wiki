@@ -1,3 +1,3 @@
 
 * [Angular Documentation](https://angular.io/)
-* [npm install] (https://www.youtube.com/watch?v=yYZh7OqD9Qo)
+* [npm install](https://www.youtube.com/watch?v=yYZh7OqD9Qo)
