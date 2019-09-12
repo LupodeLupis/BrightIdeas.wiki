@@ -11,9 +11,9 @@ Install dependencies
 npm install
 ```
 
-# Group Website
-[Group Website](http://zenit.senecac.on.ca/~prj666_193a05/overview.html)
-[Professor Website](https://zenit.senecac.on.ca/~emile.ohan/prj666/index.html)
+# Group 5 Website
+* [Group Website](http://zenit.senecac.on.ca/~prj666_193a05/overview.html)
+* [Professor Website](https://zenit.senecac.on.ca/~emile.ohan/prj666/index.html)
 
 
 
