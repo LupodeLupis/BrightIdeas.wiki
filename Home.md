@@ -18,5 +18,5 @@ This is a must-read for all members contributing to this project. It allows us t
 * [How to create a pull request for peer review](https://www.youtube.com/watch?v=8fx-EaOUK2E)
 * [Git-Hub Tutorial](https://www.youtube.com/watch?v=6bjCvZEX52w)
 
-# ANGULAR
+
 
