@@ -77,7 +77,22 @@ npm -v
 sudo node server.js
 ```
 
+# Updating node.js for Angular CLI
 
+1. Clear NPM cache
+```
+sudo npm cache clean -f
+```
+
+2. Install nodejs globally
+```
+sudo npm install -g n
+```
+
+3. Install latest version
+```
+sudo n stable
+```
 
 
 
