@@ -25,6 +25,11 @@ Make sure to branch off of develop
 git checkout develop
 ```
 
+Pull latest code from the develop branch into your local develop branch
+```
+git pull develop
+```
+
 Name your features like below. Replace only "yourfeature" with whatever you want to call it.
 ```
 git checkout -b feature-yourfeature
