@@ -35,6 +35,10 @@ Name your features like below. Replace only "yourfeature" with whatever you want
 git checkout -b feature-yourfeature
 ```
 
+Push the branch from your local to the repo so everyone can see it
+```
+git push origin feature-yourfeature
+```
 
 # Group 5 Website
 * [Group Website](http://zenit.senecac.on.ca/~prj666_193a05/overview.html)
