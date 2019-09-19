@@ -16,6 +16,13 @@ Install dependencies
 npm install
 ```
 
+Make a copy of mysql config file
+```
+cp mysql-config.js mysql-config-cp.js
+```
+
+Enter DB credentials in mysql-config-cp.js
+
 # Developer Guide
 [Must Read for developers](https://github.com/LupodeLupis/BrightIdeas/wiki/Git-Hub)
 
