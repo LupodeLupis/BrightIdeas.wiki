@@ -19,6 +19,18 @@ npm install
 # Developer Guide
 [Must Read for developers](https://github.com/LupodeLupis/BrightIdeas/wiki/Git-Hub)
 
+## Creating Features
+Make sure to branch off of develop
+```
+git checkout develop
+```
+
+Name your features like below. Replace only "yourfeature" with whatever you want to call it.
+```
+git checkout -b feature-yourfeature
+```
+
+
 # Group 5 Website
 * [Group Website](http://zenit.senecac.on.ca/~prj666_193a05/overview.html)
 * [Professor Website](https://zenit.senecac.on.ca/~emile.ohan/prj666/index.html)
