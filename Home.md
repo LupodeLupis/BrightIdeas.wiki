@@ -6,6 +6,12 @@ Clone the repo to your local machine
 git clone https://github.com/LupodeLupis/BrightIdeas.git
 ```
 
+Change directories
+
+```
+cd bright-ideas
+```
+
 Install Angular CLI 
 ```
 npm install -g @angular/cli
