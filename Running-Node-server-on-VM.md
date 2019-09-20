@@ -94,5 +94,21 @@ sudo npm install -g n
 sudo n stable
 ```
 
+# Running Node Server Continuously
+
+1. Install forever
+```
+sudo npm install -g forever
+```
+
+2. Run node processes continuously
+```
+forever start server.js
+```
+
+3. Check forever to ensure server.js is running
+```
+forever list
+```
 
 
