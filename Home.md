@@ -1,6 +1,8 @@
 # Project Architecture
 Backend: BrightIdeasAPI - Includes API endpoints and chat server hosted on Heroku
+
 Frontend: BrightIdeas - UI of the app hosted on VM
+
 Database: MySQL hosted on VM
 
 # Working on the Project
