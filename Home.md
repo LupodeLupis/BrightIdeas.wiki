@@ -1,4 +1,7 @@
 # Project Architecture
+Backend: BrightIdeasAPI - Includes API endpoints and chat server hosted on Heroku
+Frontend: BrightIdeas - UI of the app hosted on VM
+Database: MySQL hosted on VM
 
 # Working on the Project
 Clone the repo to your local machine
@@ -22,12 +25,20 @@ Install dependencies
 npm install
 ```
 
-Make a copy of mysql config file
+Build project
 ```
-cp mysql-config.js mysql-config-cp.js
+npm run build
 ```
 
-Enter DB credentials in mysql-config-cp.js
+run front-end using angular host
+```
+ng serve
+```
+
+Run front-end using node (only on vm)
+```
+node server.js
+```
 
 # Developer Guide
 [Must Read for developers](https://github.com/LupodeLupis/BrightIdeas/wiki/Git-Hub)
@@ -52,12 +63,3 @@ Push the branch from your local to the repo so everyone can see it
 ```
 git push origin feature-yourfeature
 ```
-
-# Group 5 Website
-* [Group Website](http://zenit.senecac.on.ca/~prj666_193a05/overview.html)
-* [Professor Website](https://zenit.senecac.on.ca/~emile.ohan/prj666/index.html)
-
-
-
-
-
