@@ -27,6 +27,11 @@ Install dependencies
 npm install
 ```
 
+If npm fails to install bcrypt
+```
+sudo apt-get install -y build-essential python
+```
+
 Build project
 ```
 npm run build
