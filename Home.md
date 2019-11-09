@@ -70,3 +70,7 @@ Push the branch from your local to the repo so everyone can see it
 ```
 git push origin feature-yourfeature
 ```
+
+# Updating the VM
+
+[How to update the vm](https://github.com/LupodeLupis/BrightIdeas/wiki/Updating-VM)
